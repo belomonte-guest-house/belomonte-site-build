@@ -1,0 +1,8 @@
+---
+# Run by cPanel's "Deploy HEAD Commit". Copies the build over public_html
+# without deleting anything; the root .htaccess and .well-known/ are
+# never part of site/, so the live ones are left alone.
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/belomont/public_html/
+    - /bin/cp -R site/* $DEPLOYPATH

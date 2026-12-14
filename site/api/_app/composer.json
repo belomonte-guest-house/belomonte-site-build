@@ -1,0 +1,19 @@
+{
+  "name": "belomont52/contact",
+  "description": "Contact form endpoint for the Belomont52 Guest House website.",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.1",
+    "ext-mbstring": "*",
+    "phpmailer/phpmailer": "^7.5"
+  },
+  "autoload": {
+    "psr-4": { "Belomont\\": "src/" }
+  },
+  "config": {
+    "platform": { "php": "8.1.0" },
+    "optimize-autoloader": true,
+    "sort-packages": true
+  }
+}
