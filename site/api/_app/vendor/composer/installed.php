@@ -3,7 +3,7 @@
         'name' => 'belomont52/contact',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '04f7fddb1684767ea07ac7c8be2112051bcacecf',
+        'reference' => 'c55db62e66d73671e067a457e6425399ddb4ad91',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'belomont52/contact' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '04f7fddb1684767ea07ac7c8be2112051bcacecf',
+            'reference' => 'c55db62e66d73671e067a457e6425399ddb4ad91',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
