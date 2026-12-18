@@ -1,6 +1,4 @@
 User-agent: *
 Disallow: /api/
-Disallow: /prototypes/
-Disallow: /prototype-
 
 Sitemap: https://belomonteguesthouse.pt/sitemap.xml
